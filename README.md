@@ -1,5 +1,9 @@
 # TYPE3 Clipboard Codec
 
+## TypeEdit 시험 사본
+
+[제어기 연동](AGENTS.md) · `python -m research.controller_stage --help`에서 준비된 VND 사본을 `typeedit-ctl`에 넘기는 방법을 확인한다. TypeEdit을 실행하지 않고 환경 변수와 명령 배열을 반환한다.
+
 TYPE3 Edit 프로그램에서 복사된 이진 클립보드 데이터를 역공학하고, 파싱하고, 향후 재생성까지 지원하기 위한 파이썬 라이브러리입니다.
 
 이 프로젝트는 TYPE3 Edit에서 객체를 복사했을 때 생성되는 독자적인 바이너리 클립보드 포맷을 분석하는 데 목적이 있습니다.  
